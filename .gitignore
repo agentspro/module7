@@ -26,9 +26,10 @@ multi-agent-support/gui-pptx/
 multi-agent-support/scale-pptx/
 
 # Backend: exclude all pip packages (Lambda layer)
-# Only keep: agents/, lambda_function.py, requirements.txt
+# Only keep: agents/, rag/, lambda_function.py, requirements.txt
 multi-agent-support/backend/*/
 !multi-agent-support/backend/agents/
+!multi-agent-support/backend/rag/
 multi-agent-support/backend/*.dist-info/
 multi-agent-support/backend/bin/
 multi-agent-support/backend/typing_extensions.py
