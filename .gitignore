@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.pyc
+*.so
+.venv/
+venv/
+
+# Archives
+*.zip
+
+# IDE & OS
+.DS_Store
+.claude/
+
+# Credentials
+*.csv
+
+# Node
+node_modules/
+
+# PPTX build workspaces (generated)
+multi-agent-support/pptx-workspace/
+multi-agent-support/arch-pptx/
+multi-agent-support/gcp-pptx/
+multi-agent-support/gui-pptx/
+multi-agent-support/scale-pptx/
+
+# Backend: exclude all pip packages (Lambda layer)
+# Only keep: agents/, lambda_function.py, requirements.txt
+multi-agent-support/backend/*/
+!multi-agent-support/backend/agents/
+multi-agent-support/backend/*.dist-info/
+multi-agent-support/backend/bin/
+multi-agent-support/backend/typing_extensions.py
+
+# my-aws-agent Lambda package (boto3 etc)
+my-aws-agent/package/
+
+# Temporary
+response.json
